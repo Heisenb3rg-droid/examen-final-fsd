@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Artículos Cortos - Franco Santino Di Vilio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./src/CSS/style.css">
+</head>
+<body>
+  <header>
+    <h1>Artículos Breves: Web & UI</h1>
+    <nav class="controles">
+      <a href="index.html">Inicio</a>
+      <a href="dashboard.html">Admin</a>
+      <a href="investigacion.html">Investigación</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="controles">
+      <input type="text" id="buscadorArticulos" placeholder="Buscar por título..." />
+      <select id="filtroCategoria">
+        <option value="">Todas las categorías</option>
+        <option value="Desarrollo Web">Desarrollo Web</option>
+        <option value="UI">UI</option>
+        <option value="Investigación">Investigación</option>
+      </select>
+    </div>
+
+    <div id="grillaArticulos" class="grid-pokemon"></div>
+
+    <div id="vistaLectura" class="detalle-container oculto">
+      <button id="btnVolverArticulos" class="btn-volver">Volver</button>
+      <div id="detalleArticulo"></div>
+    </div>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
