@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Admin — Dashboard - Franco Santino Di Vilio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Oswald:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./src/CSS/style.css">
+</head>
+<body>
+  <header>
+    <h1>Panel Admin</h1>
+    <nav class="controles">
+      <a href="index.html">Inicio</a>
+      <a href="dashboard.html">Admin</a>
+      <a href="investigacion.html">Investigación</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="panelUsuario" class="detalle-container">
+      <h2>Usuario activo</h2>
+      <select id="selectorUsuario"></select>
+      <p id="estadoPermisos"></p>
+    </section>
+
+    <section id="panelCrud" class="detalle-container oculto">
+      <h2>Gestionar artículos</h2>
+      <form id="formPost">
+        <input type="hidden" id="postIdEditar" />
+        <input type="text" id="postTitulo" placeholder="Título del artículo" required />
+        <select id="postCategoria" required>
+          <option value="Desarrollo Web">Desarrollo Web</option>
+          <option value="UI">UI</option>
+          <option value="Investigación">Investigación</option>
+        </select>
+        <input type="text" id="postLectura" placeholder="Tiempo de lectura (ej: 3 min)" required />
+        <input type="text" id="postResumen" placeholder="Resumen corto" required />
+        <textarea id="postContenido" placeholder="Contenido completo" required></textarea>
+        <button type="submit" class="btn-volver">Guardar artículo</button>
+      </form>
+      <div id="listaAdminPosts"></div>
+    </section>
+
+    <section id="panelLog" class="detalle-container">
+      <h2>Registro de request</h2>
+      <pre id="salidaRequest">Sin acciones registradas todavía.</pre>
+    </section>
+  </main>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>

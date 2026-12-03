@@ -1,0 +1,47 @@
+[
+  {
+    "id": "post-01",
+    "titulo": "Separar estado y DOM en TypeScript",
+    "categoria": "Desarrollo Web",
+    "fecha": "2026-12-03",
+    "tiempoLectura": "3 min",
+    "resumen": "Mantener los datos en memoria facilita filtrar y actualizar vistas sin leer el HTML.",
+    "contenido": "Guardar los artículos en un arreglo tipado permite aplicar filtros combinados por texto o categoría al instante y volver a pintar la grilla sin depender de lo que ya esté renderizado en el DOM."
+  },
+  {
+    "id": "post-02",
+    "titulo": "Transiciones CSS que aclaran estados",
+    "categoria": "UI",
+    "fecha": "2026-12-03",
+    "tiempoLectura": "3 min",
+    "resumen": "Usar transform y clases de estado ayuda a mostrar cambios de vista con fluidez.",
+    "contenido": "Alternar clases como .oculto y acompañar hover o cambios de estado con transition en transform o box-shadow mejora la respuesta visual sin recargar la página."
+  },
+  {
+    "id": "post-03",
+    "titulo": "Persistencia en localStorage junto a JSON",
+    "categoria": "Desarrollo Web",
+    "fecha": "2026-12-03",
+    "tiempoLectura": "4 min",
+    "resumen": "Combinar fetch inicial con localStorage permite conservar cambios hechos en el panel ADMIN.",
+    "contenido": "La primera vez se lee posts.json y se guarda en localStorage; después, las creaciones, ediciones o borrados desde dashboard.html actualizan ese estado persistido."
+  },
+  {
+    "id": "post-04",
+    "titulo": "Modelos mentales en interfaces interactivas",
+    "categoria": "Investigación",
+    "fecha": "2026-12-03",
+    "tiempoLectura": "4 min",
+    "resumen": "Cómo la retroalimentación inmediata ayuda a comprender el estado interno de una app.",
+    "contenido": "En la investigación sobre interfaces, mostrar con claridad qué cambió tras una acción —como un filtro activo, una vista expandida o un registro de estado— reduce la ambigüedad para quien usa el sistema."
+  },
+  {
+    "id": "post-05",
+    "titulo": "Comparación visual y lectura rápida en UI",
+    "categoria": "Investigación",
+    "fecha": "2026-12-03",
+    "tiempoLectura": "4 min",
+    "resumen": "Estructurar tarjetas breves y vistas enfocadas facilita escanear información sin saturar.",
+    "contenido": "Separar la grilla general de una vista de lectura dedicada permite explorar opciones rápido y profundizar en un tema sin perder el contexto general."
+  }
+]

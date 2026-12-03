@@ -1,0 +1,16 @@
+[
+  {
+    "id": "usr-01",
+    "nombre": "Casey Admin",
+    "rol": "Administrador",
+    "isAdmin": true,
+    "likedPostIDs": ["post-01", "post-03"]
+  },
+  {
+    "id": "usr-02",
+    "nombre": "April Lectora",
+    "rol": "Editora / Lectora",
+    "isAdmin": false,
+    "likedPostIDs": ["post-02"]
+  }
+]
